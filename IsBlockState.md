@@ -4,7 +4,7 @@ Tests if the block has certain block state properties
 ***
 ### Object info
 
-Identifier: `adjacent_block`
+Identifier: `state`
 
 Argument: state: `String`
 
