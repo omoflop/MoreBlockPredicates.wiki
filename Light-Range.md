@@ -1,5 +1,5 @@
 ### Summary 
-Tests if the block is between a certain light levels
+Tests if the light surrounding the block is between a certain light levels
 
 ***
 ### Object info
