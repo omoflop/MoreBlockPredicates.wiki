@@ -1,5 +1,5 @@
 ### Summary 
-Allows you to do AND and NOT operations on conditions, for even more customization.
+Allows you to do AND, OR, and NOT operations on conditions, for even more customization.
 
 ***
 
@@ -16,4 +16,11 @@ Allows you to do AND and NOT operations on conditions, for even more customizati
     /* override conditions go here */
 ]
 ```
+
+```json5
+"OR": [
+    /* override conditions go here */
+]
+```
+
 *Only true of all given conditions are true*
