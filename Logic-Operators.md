@@ -16,6 +16,7 @@ Allows you to do AND, OR, and NOT operations on conditions, for even more custom
     /* override conditions go here */
 ]
 ```
+*Only true of all given conditions are true*
 
 ```json5
 "OR": [
@@ -23,4 +24,4 @@ Allows you to do AND, OR, and NOT operations on conditions, for even more custom
 ]
 ```
 
-*Only true of all given conditions are true*
+*True of one or more of the given conditions are true*
