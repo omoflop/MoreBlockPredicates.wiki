@@ -5,21 +5,21 @@ Allows you to do AND, OR, and NOT operations on conditions, for even more custom
 
 ### Example usages: 
 ```json5
-"NOT": [
+"not": [
     /* override conditions go here */
 ]
 ```
 *Inverts the given conditions*
 
 ```json5
-"AND": [
+"and": [
     /* override conditions go here */
 ]
 ```
 *Only true of all given conditions are true*
 
 ```json5
-"OR": [
+"or": [
     /* override conditions go here */
 ]
 ```
